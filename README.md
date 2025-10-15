@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# Smart Recipe Generator 🧑‍🍳
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a technical assessment for the Software Engineer position at Unthinkable Solutions. It's a React application that suggests recipes based on ingredients, with an option to identify ingredients from a user-uploaded image.
 
-## Available Scripts
+**Live Application URL:** [Add Your Vercel URL Here After Deployment]
 
-In the project directory, you can run:
+---
 
-### `npm start`
+### ## Approach & Design Choices
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+My primary goal was to build a clean, modern, and user-friendly application. I chose **React** for its component-based architecture, which keeps the codebase modular and maintainable. For managing the application's state (like the list of recipes and user ingredients), I used the **Context API** to avoid prop-drilling and provide a centralized state accessible to any component.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+For the core feature of ingredient recognition, I integrated **TensorFlow.js** with the pre-trained **MobileNet model**. This approach allows for powerful, client-side image classification without needing a separate backend server, making the application fast and reducing infrastructure complexity.
 
-### `npm test`
+The recipe matching logic is straightforward: it filters a predefined JSON database of recipes, prioritizing those that contain the highest number of user-provided ingredients. To enhance the user experience, I implemented loading states for asynchronous operations and ensured the entire design is mobile-responsive using modern CSS techniques like Flexbox and Grid.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+### ## Key Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* **Ingredient Input**: Add ingredients via text input or by uploading an image for recognition.
+* **Dynamic Recipe Matching**: Instantly see recipes that match your available ingredients.
+* **Advanced Filtering**: Filter recipes by cuisine, difficulty, or dietary needs.
+* **Detailed Recipe View**: Click on any recipe to see full instructions, nutritional information, and more.
+* **Mobile-Responsive Design**: A seamless experience on both desktop and mobile devices.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### ## Tech Stack
 
-### `npm run eject`
+* **Frontend**: React.js
+* **Routing**: React Router
+* **State Management**: React Context API
+* **Image Recognition**: TensorFlow.js (MobileNet)
+* **Styling**: Plain CSS with Flexbox & Grid
+* **Deployment**: Vercel
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### ## How to Run Locally
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1.  Clone the repository:
+    ```bash
+    git clone [https://github.com/](https://github.com/)[your-username]/[your-repo-name].git
+    ```
+2.  Navigate into the project directory:
+    ```bash
+    cd [your-repo-name]
+    ```
+3.  Install the necessary dependencies:
+    ```bash
+    npm install
+    ```
+4.  Start the development server:
+    ```bash
+    npm start
+    ```
+    The application will be available at `http://localhost:3000`.
