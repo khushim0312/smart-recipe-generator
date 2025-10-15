@@ -1,0 +1,12 @@
+.ingredient-input { background: var(--elev-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.input-group { display: flex; gap: 8px; }
+.text-input { flex: 1; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--elev-2); color: var(--text); }
+.add-btn { background: var(--accent); color: #fff; border: none; padding: 10px 14px; border-radius: 10px; cursor: pointer; }
+.ingredient-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.ingredient-chip { background: #1f2330; border: 1px solid var(--border); color: var(--text); padding: 6px 10px; border-radius: 999px; cursor: pointer; }
+.ingredient-chip:disabled { opacity: 0.5; cursor: not-allowed; }
+.selected-ingredients { margin-top: 12px; }
+.ingredient-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.ingredient-tag { background: #1f2330; border: 1px solid var(--border); color: var(--text); padding: 6px 10px; border-radius: 999px; display: inline-flex; gap: 6px; align-items: center; }
+.remove-btn { background: none; border: none; cursor: pointer; }
+

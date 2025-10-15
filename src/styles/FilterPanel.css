@@ -1,0 +1,7 @@
+.filter-panel { background: var(--elev-1); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+.filter-section { margin-bottom: 12px; }
+.checkbox-group { display: flex; gap: 10px; flex-wrap: wrap; }
+.checkbox-label { display: flex; align-items: center; gap: 6px; }
+.select-input { width: 100%; padding: 6px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--elev-2); color: var(--text); }
+.clear-filters-btn { margin-top: 6px; background: #1f2330; color: var(--text); border: 1px solid var(--border); padding: 6px 10px; border-radius: 10px; cursor: pointer; }
+

@@ -1,0 +1,14 @@
+.header { background: var(--elev-2); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1000; }
+.header-content { max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+.header-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+.logo-icon { font-size: 1.4rem; }
+.header-logo h2 { font-size: 1.1rem; margin: 0; }
+.header-nav { display: flex; gap: 18px; align-items: center; }
+.nav-link { text-decoration: none; color: var(--muted); font-weight: 600; padding: 6px 10px; border-radius: 8px; }
+.nav-link:hover, .nav-link.active { color: var(--text); background: var(--elev-1); }
+
+@media (max-width: 768px) {
+  .header-content { padding: 12px 14px; }
+  .header-nav { gap: 10px; }
+  .header-logo h2 { font-size: 1rem; }
+}
